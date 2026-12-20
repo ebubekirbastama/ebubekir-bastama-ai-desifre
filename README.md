@@ -1,160 +1,141 @@
 # Ebubekir Bastama AI Deşifre
 
-![Project](https://img.shields.io/badge/Project-AI%20De%C5%9Fifre-6C63FF?style=for-the-badge)
-![Repository](https://img.shields.io/badge/Repository-Public-2EA44F?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Initial%20Setup-orange?style=for-the-badge)
+<p align="center">
+  <strong>Yapay zekâ destekli konuşma çözümleme ve metinleştirme projesi</strong><br>
+  Ses kayıtlarından metin üretme süreçlerini daha erişilebilir, düzenli ve verimli hâle getirmeyi hedefleyen proje.
+</p>
 
-> Yapay zekâ destekli deşifre (ses kaydını metne dönüştürme) projesi için oluşturulmuş GitHub deposu.
+<p align="center">
+  <img src="https://img.shields.io/badge/Project-AI%20De%C5%9Fifre-635BFF?style=for-the-badge" alt="AI Deşifre">
+  <img src="https://img.shields.io/badge/Platform-GitHub-181717?style=for-the-badge&logo=github" alt="GitHub">
+  <img src="https://img.shields.io/badge/Language-TBD-lightgrey?style=for-the-badge" alt="Teknoloji henüz belirlenmedi">
+</p>
 
-## 📌 Proje Hakkında
+## Proje Hakkında
 
-**Ebubekir Bastama AI Deşifre**, adı itibarıyla yapay zekâ destekli ses deşifre iş akışına yönelik bir proje deposudur.
+**Ebubekir Bastama AI Deşifre**, ses kayıtlarının yapay zekâ destekli yöntemlerle yazılı metne dönüştürülmesi alanına odaklanan bir proje çalışmasıdır.
 
-**Önemli durum notu:** Bu README hazırlanırken deponun varsayılan `main` dalında uygulama kaynak kodu, bağımlılık tanımı veya çalıştırılabilir proje dosyaları bulunmuyordu. Bu nedenle kullanılan yapay zekâ modeli, programlama dili, arayüz, desteklenen ses biçimleri ve mevcut özellikler hakkında doğrulanmamış iddialar eklenmemiştir.
+Projenin temel yaklaşımı; ses içeriğinin metne aktarılması, elde edilen metnin kullanıcı tarafından incelenebilmesi ve ihtiyaç duyulan biçimde kullanılabilmesi için anlaşılır bir deşifre süreci oluşturmaktır.
 
-Aşağıdaki kurulum ve kullanım başlıkları, uygulama kodu eklendiğinde tamamlanması gereken proje dokümantasyonunu tanımlar.
+Bu depo, projenin kaynak kodu ve teknik bileşenlerinin geliştirileceği merkezî alandır. Uygulamanın gerçek mimarisi ve özellikleri, kod tabanı oluşturuldukça bu dokümana doğrulanmış bilgilerle eklenecektir.
 
-## ✨ Proje Kapsamı
+## Projenin Hedefleri
 
-Deşifre uygulamasının kaynak kodu eklendiğinde bu bölümde yalnızca gerçekten uygulanmış özellikler listelenecektir. Örneğin:
+Proje geliştirme sürecinde aşağıdaki başlıklar hedef kapsam olarak değerlendirilmektedir:
 
-- Ses/video dosyası alma ve doğrulama
-- Konuşmayı metne dönüştürme
-- Deşifre çıktısını görüntüleme ve düzenleme
-- Metin çıktısını dışa aktarma
-- Uzun kayıtlar için işlem durumu ve hata bildirimi
+- Ses kayıtlarının metne dönüştürülmesi için yapay zekâ tabanlı bir çözüm oluşturulması
+- Deşifre sürecinin kolay takip edilebilir hâle getirilmesi
+- Üretilen metnin okunabilir ve düzenlenebilir biçimde sunulması
+- Farklı kayıt senaryolarına uygun bir iş akışı tasarlanması
+- Hata yönetimi, performans ve kullanım kolaylığının gözetilmesi
+- Gerekli görüldüğünde metin çıktılarının farklı formatlarda alınabilmesi
 
-> Yukarıdaki maddeler hedef özellik örnekleridir; mevcut depoda uygulanmış oldukları anlamına gelmez.
+> Bu maddeler projenin hedeflerini ifade eder; henüz depoda doğrulanmış veya yayımlanmış uygulama özellikleri olarak değerlendirilmemelidir.
 
-## 🧰 Teknoloji Kartları
+## Genel İş Akışı
 
-| Teknoloji / Bileşen | Durum |
+Planlanan deşifre süreci kavramsal olarak aşağıdaki adımlardan oluşur:
+
+1. **Kayıt seçimi:** Deşifre edilecek ses kaynağının belirlenmesi.
+2. **Ön kontrol:** Dosyanın ve ses verisinin işleme uygunluğunun kontrol edilmesi.
+3. **Ses işleme:** Kayıt verisinin kullanılacak konuşma tanıma sistemine hazırlanması.
+4. **Deşifre:** Konuşmanın metin çıktısına dönüştürülmesi.
+5. **Sonuç kontrolü:** Oluşturulan metnin incelenmesi ve gerekli düzenlemelerin yapılması.
+6. **Çıktı:** Metnin ihtiyaç duyulan biçimde kullanılması veya dışa aktarılması.
+
+Bu akış, hedeflenen kullanım senaryosunu açıklar; mevcut bir uygulama ekranını veya tamamlanmış teknik mimariyi temsil etmez.
+
+## Teknoloji ve Mimari
+
+Kullanılacak programlama dili, yapay zekâ modeli, servis sağlayıcısı ve arayüz teknolojisi kaynak kodu üzerinden doğrulanmadan belirtilmemiştir. Böylece dokümantasyonun varsayımlara değil, projenin gerçek teknik yapısına dayanması amaçlanır.
+
+| Bileşen | Bilgi |
 |---|---|
-| 🤖 Yapay zekâ / konuşma tanıma modeli | Henüz kaynak kodundan doğrulanamadı |
-| 🧑‍💻 Programlama dili | Henüz belirlenemedi |
-| 🖥️ Kullanıcı arayüzü | Henüz belirlenemedi |
-| 📦 Bağımlılıklar | Bağımlılık dosyası bulunmuyor |
-| 🧪 Test altyapısı | Henüz belirlenemedi |
+| Proje alanı | Yapay zekâ destekli ses deşifre |
+| Programlama dili | Kaynak kodu eklendiğinde belirlenecek |
+| Konuşma tanıma motoru | Henüz doğrulanmadı |
+| Kullanıcı arayüzü | Henüz doğrulanmadı |
+| Bağımlılıklar | Bağımlılık dosyası henüz bulunmuyor |
+| Test altyapısı | Henüz doğrulanmadı |
 
-Teknoloji rozetleri, gerçek proje dosyaları eklendikten sonra kullanılan kütüphane ve sürümlerle güncellenecektir.
+## Depo Yapısı
 
-## 📁 Proje Yapısı
+Mevcut depo içeriğinde README dokümantasyonu dışında uygulama yapısını tanımlamaya yetecek kaynak dosyaları bulunmadığından, burada varsayımsal klasör veya dosya adları gerçek proje yapısı gibi sunulmamıştır.
 
-Depoda uygulama dosyaları henüz bulunmadığından mevcut bir klasör ağacı gösterilmemiştir.
+Kaynak kodu eklendiğinde bu bölüm; uygulama modüllerini, yapılandırma dosyalarını, testleri ve temel bileşenleri gösterecek şekilde güncellenecektir.
 
-Kaynak kodu eklendiğinde bu bölüm gerçek dosya ve klasör adlarıyla güncellenecektir. Örnek bir dokümantasyon yapısı:
+## Kurulum
 
-```text
-ebubekir-bastama-ai-desifre/
-├── README.md
-├── kaynak-kodlari/       # Uygulama kodu eklendiğinde
-├── requirements.txt     # Python kullanılırsa
-├── .env.example         # Gerekli ayarlar tanımlanırsa
-└── tests/               # Testler eklendiğinde
-```
+Uygulama kaynak kodu ve bağımlılık tanımları henüz yayımlanmadığı için şu anda doğrulanmış bir kurulum veya çalıştırma komutu bulunmamaktadır.
 
-Bu ağaç bir öneridir; mevcut repository içeriğini temsil etmez.
-
-## 🚀 Kurulum
-
-Şu an depoda kurulabilecek bir uygulama veya tanımlı bağımlılık listesi bulunmadığı için doğrulanmış kurulum komutu verilemiyor.
-
-Kaynak kodu ve teknoloji yığını eklendiğinde bu bölümde:
-
-1. Gerekli çalışma zamanı ve sürüm bilgileri,
-2. Depoyu klonlama,
-3. Bağımlılıkları yükleme,
-4. Gerekli ortam değişkenlerini yapılandırma,
-5. Uygulamayı başlatma
-
-adımları, gerçek dosya adları ve komutlarla açıklanacaktır.
-
-Depoyu klonlamak için:
+Depoyu yerel ortama almak için:
 
 ```bash
 git clone https://github.com/ebubekirbastama/ebubekir-bastama-ai-desifre.git
 cd ebubekir-bastama-ai-desifre
 ```
 
-## ▶️ Kullanım
+Uygulamanın kurulumu için gerekli ortam, paketler ve başlatma komutları teknik altyapı netleştiğinde bu bölüme eklenecektir.
 
-Uygulama kaynak kodu henüz depoda bulunmadığından çalıştırma veya deşifre komutu tanımlı değildir.
+## Kullanım
 
-Uygulama hazır olduğunda bu bölüm; desteklenen dosya türlerini, dosya yükleme/işleme adımlarını, dil ve model ayarlarını (varsa), çıktı biçimlerini ve örnek kullanım senaryolarını açıklayacaktır.
+Çalıştırılabilir uygulama dosyaları henüz depoda yer almadığından şu an için uygulamaya ait bir kullanım komutu veya ekran akışı yayımlanmamıştır.
 
-## 🔍 Planlanan Çalışma Akışı
+Uygulama kodu tamamlandığında bu bölümde aşağıdaki bilgiler sunulacaktır:
 
-Aşağıdaki akış, bir AI deşifre uygulamasında bulunabilecek genel süreci gösterir; mevcut uygulamanın tamamlanmış işlevleri değildir.
+- Desteklenen ses dosyası biçimleri
+- Deşifre işleminin başlatılması
+- Varsa dil ve model seçenekleri
+- İşlem durumu ve hata mesajları
+- Metin sonucunun görüntülenmesi ve düzenlenmesi
+- Desteklenen dışa aktarma biçimleri
 
-```text
-Ses / Video Kaynağı
-        │
-        ▼
-Dosya ve Biçim Kontrolü
-        │
-        ▼
-Sesin Hazırlanması
-        │
-        ▼
-Konuşma Tanıma Modeli
-        │
-        ▼
-Deşifre Metni
-        │
-        ▼
-Görüntüleme / Düzenleme / Dışa Aktarma
-```
+## Güvenlik ve Gizlilik
 
-## ⚠️ Teknik Sınırlamalar ve Mevcut Durum
+Ses kayıtları kişisel, ticari veya kurumsal açıdan hassas bilgiler içerebilir. Bu nedenle uygulama geliştirilirken veri güvenliği ve gizlilik temel tasarım konuları arasında ele alınmalıdır.
 
-- Depoda uygulama kaynak kodu bulunmadığından yazılımın çalıştırılabilirliği doğrulanamamıştır.
-- Programlama dili, framework, model sağlayıcısı ve model sürümü bilinmemektedir.
-- Desteklenen ses/video biçimleri ve dosya boyutu sınırları tanımlanmamıştır.
-- Çevrimdışı/çevrimiçi çalışma durumu bilinmemektedir.
-- Konuşmacı ayrımı, zaman damgası, çoklu dil ve noktalama özellikleri doğrulanmamıştır.
-- Performans, doğruluk ve donanım gereksinimleri hakkında ölçüm bulunmamaktadır.
-- Otomatik test veya CI yapılandırması doğrulanamamıştır.
+Uygulamanın gerçek çalışma biçimi belirlendiğinde özellikle şu konular açıklığa kavuşturulmalıdır:
 
-Bu maddeler eksiklikleri şeffaf biçimde belirtir; kaynak kodu eklendikçe güncellenecektir.
+- Ses verisinin yerel ortamda mı yoksa harici bir servis üzerinden mi işlendiği
+- Harici servise aktarılması hâlinde gönderilen veri kapsamı
+- API anahtarı ve erişim bilgilerinin güvenli saklanması
+- Geçici dosyaların, kayıtların ve işlem çıktılarının yaşam döngüsü
+- Hata kayıtlarında hassas verilerin korunması
+- Ses kayıtlarının işlenmesi için gerekli izin ve hukuki yükümlülükler
 
-## 🔐 Güvenli Kullanım ve Gizlilik
+**Not:** Bu bölüm güvenli geliştirme yaklaşımını tanımlar. Depoda henüz uygulama kodu bulunmadığından mevcut veri işleme davranışına ilişkin bir güvenlik garantisi verilmemektedir.
 
-Deşifre edilecek ses kayıtları kişisel veya kurumsal açıdan hassas bilgiler içerebilir. Uygulama geliştirildiğinde aşağıdaki konuların açıkça belgelenmesi gerekir:
+## Geliştirme Yol Haritası
 
-- Ses dosyalarının yerel cihazda mı yoksa harici bir serviste mi işlendiği,
-- Harici API kullanılıyorsa hangi verilerin gönderildiği,
-- API anahtarlarının ortam değişkenleri veya güvenli sır yönetimiyle saklanması,
-- Yüklenen dosyaların ve geçici çıktıların ne zaman silindiği,
-- Kayıtların yalnızca gerekli izin ve hukuki dayanakla işlenmesi,
-- Hassas kayıtların log dosyalarına veya hata raporlarına yazılmaması.
+Aşağıdaki maddeler, proje ilerledikçe değerlendirilebilecek geliştirme başlıklarıdır:
 
-**Gerçek uygulamanın veri işleme yöntemi kaynak kodu eklendikten sonra bu bölümde kesinleştirilmelidir.**
+- [ ] Uygulama kaynak kodunun ve temel proje yapısının eklenmesi
+- [ ] Kullanılacak konuşma tanıma teknolojisinin belirlenmesi
+- [ ] Kurulum ve bağımlılık adımlarının belgelenmesi
+- [ ] Temel deşifre iş akışının oluşturulması
+- [ ] İşlem durumu ve hata yönetiminin eklenmesi
+- [ ] Metin görüntüleme ve düzenleme özelliklerinin geliştirilmesi
+- [ ] Uygun çıktı formatlarının desteklenmesi
+- [ ] Testlerin ve örnek kullanım senaryolarının hazırlanması
+- [ ] Ekran görüntüleri ve teknik mimari dokümanının eklenmesi
 
-## 🛠️ Modernizasyon ve Geliştirme Önerileri
+## Katkı ve Geri Bildirim
 
-Kaynak kodu eklendiğinde proje ihtiyaçlarına göre değerlendirilebilecek geliştirmeler:
+Projenin gelişimine yönelik öneri, hata bildirimi ve katkılar GitHub üzerinden iletilebilir. Kaynak kodu ve katkı süreci yayımlandığında kurulum, geliştirme ortamı ve katkı kuralları ayrıca belgelendirilecektir.
 
-- Kullanılan konuşma tanıma motoru ve sürümünün belgelenmesi
-- Büyük dosyalar için parça/parça işleme
-- İşlem ilerlemesi, iptal ve yeniden deneme desteği
-- Anlaşılır hata mesajları ve yapılandırılmış loglama
-- Çoklu dil ve konuşmacı ayrımı (gerekiyorsa)
-- TXT, SRT, VTT veya DOCX dışa aktarma (gerekiyorsa)
-- API anahtarları için güvenli yapılandırma
-- Dosya türü ve boyutu doğrulaması
-- Birim testleri ve örnek test kayıtları
-- CI iş akışı ve sürümleme
-- Kurulum/kullanım ekran görüntüleri ve örnek çıktı
+## Lisans
 
-## 📄 Lisans
+Depoda henüz bir lisans dosyası bulunmamaktadır. Lisans eklenene kadar bu README, kodun kullanımı, değiştirilmesi veya yeniden dağıtılması için ayrıca bir izin sağlamaz.
 
-Bu repository için lisans koşulları henüz belgelenmemiştir. Depoya bir `LICENSE` dosyası eklenene kadar kullanım, değiştirme ve yeniden dağıtım izinleri hakkında bu README üzerinden lisans verilmiş sayılmaz.
+## Geliştirici
 
-## 👤 Geliştirici
+**Ebubekir Bastama**
 
-**Ebubekir Bastama**  
-GitHub: [@ebubekirbastama](https://github.com/ebubekirbastama)
+- GitHub: [@ebubekirbastama](https://github.com/ebubekirbastama)
+- Repository: [ebubekir-bastama-ai-desifre](https://github.com/ebubekirbastama/ebubekir-bastama-ai-desifre)
 
 ---
 
-README, uygulamanın gerçek kaynak kodu ve bağımlılıkları depoya eklendiğinde doğrulanmış teknik bilgilerle genişletilecektir.
+<p align="center">
+  <sub>Ebubekir Bastama AI Deşifre · Proje dokümantasyonu</sub>
+</p>
